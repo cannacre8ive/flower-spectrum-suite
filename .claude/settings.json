@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test)",
+      "Bash(npm run check)",
+      "Bash(npm run build)",
+      "Bash(node --test tests/*)",
+      "Bash(git status)",
+      "Bash(git status *)",
+      "Bash(git diff)",
+      "Bash(git diff *)",
+      "Bash(git log)",
+      "Bash(git log *)",
+      "Bash(git show)",
+      "Bash(git show *)",
+      "Bash(git branch)",
+      "Bash(git branch *)",
+      "Bash(shasum -a 256 source/*)"
+    ],
+    "deny": [
+      "Read(./.env*)",
+      "Edit(./source/**)",
+      "Write(./source/**)",
+      "Bash(git push origin main)",
+      "Bash(git push origin main *)",
+      "Bash(git push --force)",
+      "Bash(git push --force *)",
+      "Bash(vercel --prod)",
+      "Bash(vercel --prod *)",
+      "Bash(vercel deploy --prod)",
+      "Bash(vercel deploy --prod *)"
+    ]
+  }
+}
